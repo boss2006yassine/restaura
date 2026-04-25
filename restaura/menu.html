@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Philadelphia Restaurant</title>
+    <meta name="description" content="Découvrez notre menu varié: Burgers, Tacos, Pizzas. Commande possible via Glovo.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Philadelphia <span>Restaurant</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                <li><a href="menu.html" class="active" data-i18n="nav_menu">Menu</a></li>
+                <li><a href="galerie.html" data-i18n="nav_gallery">Galerie</a></li>
+                <li><a href="avis.html" data-i18n="nav_reviews">Avis</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <button id="lang-toggle" class="lang-toggle">AR</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h1 class="section-title" data-i18n="nav_menu">Menu</h1>
+            
+            <div class="menu-controls">
+                <div class="categories" id="menu-categories">
+                    <!-- Loaded dynamically -->
+                </div>
+                <input type="text" id="menu-search" class="search-bar" placeholder="Rechercher un plat..." data-i18n="search_placeholder">
+            </div>
+
+            <div class="grid" id="menu-grid">
+                <!-- Loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_rights">© 2026 Philadelphia Restaurant. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
