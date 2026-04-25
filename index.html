@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philadelphia Restaurant | Excellence Culinaire à Casablanca</title>
+    <meta name="description" content="Découvrez le restaurant Philadelphia à Casablanca. Menu varié, plats populaires, burgers, pizzas et ambiance luxueuse.">
+    
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Philadelphia Restaurant">
+    <meta property="og:description" content="Découvrez une expérience gastronomique unique au cœur de Casablanca.">
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js" defer></script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Philadelphia Restaurant",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Casablanca",
+        "addressCountry": "MA"
+      },
+      "telephone": "+212522217619",
+      "servesCuisine": "International",
+      "openingHours": "Mo-Su 11:00-03:00"
+    }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Philadelphia <span>Restaurant</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-i18n="nav_home">Accueil</a></li>
+                <li><a href="menu.html" data-i18n="nav_menu">Menu</a></li>
+                <li><a href="galerie.html" data-i18n="nav_gallery">Galerie</a></li>
+                <li><a href="avis.html" data-i18n="nav_reviews">Avis</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <button id="lang-toggle" class="lang-toggle">AR</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 data-i18n="hero_title">L'excellence culinaire à Casablanca</h1>
+                <p data-i18n="hero_subtitle">Découvrez une expérience gastronomique unique au cœur de la ville.</p>
+                <a href="menu.html" class="btn" data-i18n="hero_cta_menu">Voir le Menu</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_rights">© 2026 Philadelphia Restaurant. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
